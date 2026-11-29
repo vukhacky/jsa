@@ -1,0 +1,15 @@
+{
+  "status": "PASS_INDEPENDENT_FULL_ARITY7_CERTIFICATE",
+  "precision_bits": 384,
+  "catalogue_built_from_elementary_moves": 1007,
+  "six_bit_crosscheck": 41,
+  "independent_DFS_nodes": 4101,
+  "catalogue_sha256": "7337045434a4089973c151add2ddaf899d5ee80157d1a849056d19d3360a3700",
+  "dual_orbits": 571,
+  "dictator_orbits": 1,
+  "arity_five_dependency_orbits": 6,
+  "all_final_certificate_panels_replayed": 250250,
+  "minimum_replayed_margin": "[4.908629254623424646257282141427223893666069374790209234633001403462684714157249714193982784307137860222246614768188e-11 +/- 1.45e-126]",
+  "elapsed_seconds": 290.29588923400297,
+  "scope": "Complete exact catalogue, every analytic endpoint, every closed rational panel; arbitrary inner/outer conclusion additionally uses audited convex compression."
+}

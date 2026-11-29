@@ -1,0 +1,21 @@
+{
+  "status": "PASS: independent full monotone-five-bit certificate replay",
+  "precision_bits": 384,
+  "monotone_counts_by_poset_DFS": [
+    2,
+    3,
+    6,
+    20,
+    168,
+    7581
+  ],
+  "balanced_count": 621,
+  "orbits_by_adjacent_swap_BFS": 16,
+  "orbit_sha256": "52364f3d1d05c19a53f7c95d6588d4182348536b6e262fac9a01eb5478ffe502",
+  "nondictator_orbits": 15,
+  "rational_panels_checked": 8811,
+  "minimum_compact_margin": "[2.752156437738421583986730126285643803053663446895032330447369306916334459915327026457987358298851177096366882331338e-6 +/- 3.44e-121]",
+  "exact_low_rho_coefficient": "8352649/579862528",
+  "high_rho_endpoint_margin": "[0.00137443821997956953925591708376373895878165243297251004081593710629896573068777823464650094998372776576787713450 +/- 5.82e-114]",
+  "scope": "Complete monotone arity-five compact replay plus endpoint constants; the extension to nonmonotone inners requires the separately proved convex compression argument."
+}

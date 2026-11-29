@@ -1,0 +1,38 @@
+{"catalogue": "PASS", "count": 1007, "independent_DFS_nodes": 4101, "orbits": 571}
+{"completed_orbits": 26, "panels": 85860, "elapsed_seconds": 81.83}
+{"completed_orbits": 51, "panels": 94532, "elapsed_seconds": 90.8}
+{"completed_orbits": 76, "panels": 103995, "elapsed_seconds": 101.08}
+{"completed_orbits": 101, "panels": 114387, "elapsed_seconds": 113.61}
+{"completed_orbits": 126, "panels": 122109, "elapsed_seconds": 124.12}
+{"completed_orbits": 151, "panels": 129534, "elapsed_seconds": 134.56}
+{"completed_orbits": 176, "panels": 137343, "elapsed_seconds": 143.49}
+{"completed_orbits": 201, "panels": 145076, "elapsed_seconds": 157.38}
+{"completed_orbits": 226, "panels": 153072, "elapsed_seconds": 166.76}
+{"completed_orbits": 251, "panels": 160435, "elapsed_seconds": 178.65}
+{"completed_orbits": 276, "panels": 169224, "elapsed_seconds": 192.81}
+{"completed_orbits": 301, "panels": 177282, "elapsed_seconds": 203.24}
+{"completed_orbits": 326, "panels": 185457, "elapsed_seconds": 211.3}
+{"completed_orbits": 351, "panels": 192829, "elapsed_seconds": 220.75}
+{"completed_orbits": 376, "panels": 199098, "elapsed_seconds": 225.68}
+{"completed_orbits": 401, "panels": 205925, "elapsed_seconds": 232.25}
+{"completed_orbits": 426, "panels": 212828, "elapsed_seconds": 242.11}
+{"completed_orbits": 451, "panels": 219660, "elapsed_seconds": 248.73}
+{"completed_orbits": 476, "panels": 226814, "elapsed_seconds": 258.39}
+{"completed_orbits": 501, "panels": 233556, "elapsed_seconds": 271.17}
+{"completed_orbits": 526, "panels": 240047, "elapsed_seconds": 279.88}
+{"completed_orbits": 551, "panels": 246278, "elapsed_seconds": 286.9}
+{
+  "status": "PASS_INDEPENDENT_FULL_ARITY7_CERTIFICATE",
+  "precision_bits": 384,
+  "catalogue_built_from_elementary_moves": 1007,
+  "six_bit_crosscheck": 41,
+  "independent_DFS_nodes": 4101,
+  "catalogue_sha256": "7337045434a4089973c151add2ddaf899d5ee80157d1a849056d19d3360a3700",
+  "dual_orbits": 571,
+  "dictator_orbits": 1,
+  "arity_five_dependency_orbits": 6,
+  "all_final_certificate_panels_replayed": 250250,
+  "minimum_replayed_margin": "[4.908629254623424646257282141427223893666069374790209234633001403462684714157249714193982784307137860222246614768188e-11 +/- 1.45e-126]",
+  "elapsed_seconds": 290.29588923400297,
+  "scope": "Complete exact catalogue, every analytic endpoint, every closed rational panel; arbitrary inner/outer conclusion additionally uses audited convex compression."
+}
