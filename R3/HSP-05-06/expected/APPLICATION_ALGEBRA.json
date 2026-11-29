@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks_count": 18,
+  "checks": [
+    "parity correction S^2(1-d^2)=4EO",
+    "Gaussian-normalized corrected Renyi power",
+    "mesh normalization",
+    "subadditivity identity",
+    "variance as weighted pairwise squared differences (three symbolic bins)",
+    "covariance as pairwise product identity",
+    "binary-bin variance",
+    "likelihood-affinity power factorization n=2",
+    "likelihood-affinity power factorization n=3",
+    "likelihood-affinity power factorization n=4",
+    "likelihood-affinity power factorization n=5",
+    "likelihood-affinity power factorization n=6",
+    "likelihood-affinity power factorization n=7",
+    "likelihood-affinity power factorization n=8",
+    "likelihood-affinity power factorization n=9",
+    "likelihood-affinity power factorization n=10",
+    "conditional sign probability",
+    "Fisher information from centered projected score"
+  ],
+  "sympy_version": "1.14.0",
+  "scope": "Exact identities used by the new corollaries; no claim of formalizing their analytic or statistical proofs."
+}

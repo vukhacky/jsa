@@ -1,0 +1,25 @@
+{
+  "arithmetic": "exact integer and rational; 50 Taylor terms and 60-digit root grids",
+  "parameters": {
+    "v0": 1,
+    "v1": 0,
+    "a": "-3/2",
+    "b": 0,
+    "delta": 1
+  },
+  "witness_vector": [
+    "-23/24",
+    "71/24",
+    "-3",
+    "1"
+  ],
+  "witness_quadratic_interval_decimal": [
+    "-0.00000699423315726462935770329841975332008412813306",
+    "-0.00000699423315726462935770329841975332008412813306"
+  ],
+  "positive_suffix_max_upper_bound_decimal": "11.7146095151085783033473636496342086174179747",
+  "proved_gap_strictly_greater_than": "597/1000000000",
+  "rational_gap_lower_bound_decimal": "5.97051824247693391858217021254639020645476626E-7",
+  "rational_gap_lower_bound_exact": "251792393661526656877318743111119523028612790085098095258/421726194336302480447161968705574621346570116091323234089804241",
+  "note": "Displayed decimals are approximations; certificate comparisons are exact."
+}

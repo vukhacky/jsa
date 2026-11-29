@@ -1,0 +1,47 @@
+{
+  "small": [
+    {
+      "dimension": 1,
+      "balanced": 2,
+      "equality_majorities": 2,
+      "increasing_nonconstant": 1,
+      "thresholds": 1
+    },
+    {
+      "dimension": 2,
+      "balanced": 6,
+      "equality_majorities": 4,
+      "increasing_nonconstant": 4,
+      "thresholds": 4
+    },
+    {
+      "dimension": 3,
+      "balanced": 70,
+      "equality_majorities": 14,
+      "increasing_nonconstant": 18,
+      "thresholds": 12
+    },
+    {
+      "dimension": 4,
+      "balanced": 12870,
+      "equality_majorities": 40,
+      "increasing_nonconstant": 166,
+      "thresholds": 32
+    }
+  ],
+  "eight": {
+    "signed_majorities_tested": 3280,
+    "influence_radius_deficit_distance": [
+      "17/8",
+      "187/128",
+      "13/64",
+      "7/64"
+    ],
+    "radius_histogram": {
+      "4": 1,
+      "3": 18,
+      "2": 79,
+      "1": 158
+    }
+  }
+}

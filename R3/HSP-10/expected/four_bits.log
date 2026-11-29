@@ -1,0 +1,43 @@
+{
+  "CK-A integer verification of distance inequality and equality classification": {
+    "([1, 1, 1, 1], 2)": {
+      "functions": 65534,
+      "exact_equalities": 216,
+      "smallest_positive_slack": 16,
+      "slack_denominator": 256
+    },
+    "([1, 2, 3, 4], 5)": {
+      "functions": 65534,
+      "exact_equalities": 216,
+      "smallest_positive_slack": 3600,
+      "slack_denominator": 390625
+    }
+  },
+  "HSP10 maximum excess over two-sided and upper bound at six correlations, all 65534 nonconstant functions; floating point": {
+    "0": [
+      0.0,
+      0.0
+    ],
+    "0.25": [
+      0.0,
+      0.0
+    ],
+    "0.5": [
+      0.0,
+      0.0
+    ],
+    "0.75": [
+      0.0,
+      0.0
+    ],
+    "0.9375": [
+      0.0,
+      0.0
+    ],
+    "0.984375": [
+      0.0,
+      0.0
+    ]
+  },
+  "numpy": "2.3.5"
+}

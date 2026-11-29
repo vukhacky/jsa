@@ -1,0 +1,14 @@
+{
+  "minimizing_height_numerical": 0.05471049905042548,
+  "optimal_exponent_numerical": 0.6611567425912672,
+  "minimizing_height_certified_interval": [
+    "0.05471049905042551754",
+    "0.05471049905042551755"
+  ],
+  "optimal_exponent_certified_interval": [
+    "0.66115674259126717",
+    "0.66115674259126718"
+  ],
+  "endpoint_profile_ratio_numerical": 1.0916929877704218,
+  "profile_ratio_endpoint_is_continuous_limit": true
+}

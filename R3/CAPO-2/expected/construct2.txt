@@ -1,0 +1,31 @@
+{
+  "v0": "1",
+  "v1": "1/3",
+  "c": "-4/5",
+  "delta": "1/2",
+  "nu_exact": "5/2",
+  "minimal_matrix_size": 5,
+  "h": "1/16",
+  "nodes": [
+    "0",
+    "1/16",
+    "1/8",
+    "3/16",
+    "1/4"
+  ],
+  "witness_vector": [
+    "878626264605353675931000228173391585929/5000000000000000000000000000000000000000",
+    "-3426088671765290780995670214389400658779/5000000000000000000000000000000000000000",
+    "1",
+    "-6473485589877982844593507996447859549563/10000000000000000000000000000000000000000",
+    "1568412064323275177385426404624914552089/10000000000000000000000000000000000000000"
+  ],
+  "working_decimal_precision": 80,
+  "approximate_normalized_schur_complement": "-1.70955009271524540041822624239e-10",
+  "quadratic_form_interval": "[-4.78881857345628757612719522819e-12, -4.78881857345628757612719522819e-12]",
+  "sign_split_log_gap_interval": "[1.30139907471688690661400962545e-12, 1.30139907471688690661400962545e-12]",
+  "lower_envelope_gap_interval": "[4.7426409005161992345226188425e-12, 4.7426409005161992345226188425e-12]",
+  "upper_envelope_gap_interval": "[4.80955354890302030143212874741e-12, 4.80955354890302030143212874741e-12]",
+  "verification": "strict negative upper interval endpoint for rational witness",
+  "note": "Displayed numbers are rounded; verification uses full interval precision. A null strengthened bound is unresolved or incompatible with that envelope direction; the sign-split certificate remains valid."
+}

@@ -1,0 +1,29 @@
+{
+  "v0": "1",
+  "v1": "0",
+  "c": "-3/2",
+  "delta": "1",
+  "nu_exact": "4/3",
+  "minimal_matrix_size": 4,
+  "h": "1/6",
+  "nodes": [
+    "0",
+    "1/6",
+    "1/3",
+    "1/2"
+  ],
+  "witness_vector": [
+    "-1537816901829588379919621768206319602437/5000000000000000000000000000000000000000",
+    "9676865184556275972831966669674519191167/10000000000000000000000000000000000000000",
+    "-1",
+    "847521381885107854807434586944588981361/2500000000000000000000000000000000000000"
+  ],
+  "working_decimal_precision": 80,
+  "approximate_normalized_schur_complement": "-0.00000595020813424942547383242891902",
+  "quadratic_form_interval": "[-0.00000107001548541589143805840403413, -0.00000107001548541589143805840403413]",
+  "sign_split_log_gap_interval": "[0.000000270324953884325507384228281266, 0.000000270324953884325507384228281266]",
+  "lower_envelope_gap_interval": "[0.000000829245731120407138643786653733, 0.000000829245731120407138643786653733]",
+  "upper_envelope_gap_interval": "[0.000000946922815056683233122322827294, 0.000000946922815056683233122322827294]",
+  "verification": "strict negative upper interval endpoint for rational witness",
+  "note": "Displayed numbers are rounded; verification uses full interval precision. A null strengthened bound is unresolved or incompatible with that envelope direction; the sign-split certificate remains valid."
+}

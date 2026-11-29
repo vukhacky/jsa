@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks_count": 13,
+  "checks": [
+    "adaptive Riccati residual",
+    "initial Riccati residual",
+    "lower Riccati contact",
+    "B negative polynomial",
+    "B order derivative polynomial",
+    "small t6 coefficient",
+    "small t8 coefficient",
+    "small t8 shifted numerator",
+    "saddle polynomial Gaussian moments",
+    "printed P1 third derivative",
+    "printed P2 third derivative",
+    "printed P3 first derivative",
+    "printed Q fourth derivative"
+  ],
+  "sympy_version": "1.14.0"
+}
