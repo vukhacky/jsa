@@ -1,0 +1,6 @@
+{
+  "exact_stability_cases": 40,
+  "recurrence_truth_tables": 8,
+  "threshold_influence_cases": 1566,
+  "nonidentical_gadgets_error": "13989/67228"
+}

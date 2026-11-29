@@ -1,0 +1,18 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "processor": "",
+  "highs_threads": 1,
+  "highs_parallel": false,
+  "blas_threads": "1",
+  "omp_threads": "1",
+  "seeds": 12,
+  "copies": [
+    8,
+    64,
+    256
+  ],
+  "repeats": 3
+}

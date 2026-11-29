@@ -1,0 +1,42 @@
+[
+  {
+    "coordinate_affinities": [
+      "3/5",
+      "4/5",
+      "9/10",
+      "24/25"
+    ],
+    "inputs": 4,
+    "functions": 256,
+    "enumeration": "antipodal",
+    "minimum_affinity_functions": 2,
+    "sharp_linear_witnesses_orthogonal_to_first": null,
+    "smallest_positive_excess_lower_bound": "1/5"
+  },
+  {
+    "coordinate_affinities": [
+      "1/4",
+      "1/2",
+      "3/4"
+    ],
+    "inputs": 3,
+    "functions": 70,
+    "enumeration": "balanced",
+    "minimum_affinity_functions": 2,
+    "sharp_linear_witnesses_orthogonal_to_first": 2,
+    "smallest_positive_excess_lower_bound": "1/4"
+  },
+  {
+    "coordinate_affinities": [
+      "0",
+      "2/3",
+      "1"
+    ],
+    "inputs": 3,
+    "functions": 70,
+    "enumeration": "balanced",
+    "minimum_affinity_functions": 2,
+    "sharp_linear_witnesses_orthogonal_to_first": 4,
+    "smallest_positive_excess_lower_bound": "2/3"
+  }
+]

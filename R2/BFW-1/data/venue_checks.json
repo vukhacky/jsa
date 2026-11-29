@@ -1,0 +1,11 @@
+{
+  "seed": 20261110,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "interpretation": "floating-point diagnostics, not proof certificates",
+  "quadratic_decisions": 60,
+  "feature_cases": 40,
+  "hellinger_cell_cases": 10000,
+  "binomial_tail_cases": 12
+}

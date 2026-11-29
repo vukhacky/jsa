@@ -1,0 +1,19 @@
+{
+  "seed": 20261128,
+  "direction_parameter_cases": 3072,
+  "ratios_and_violations": {
+    "weight_fraction": 0.14105466206657377,
+    "feature_fraction": 0.07921468282847366,
+    "gram_lower_excess": 0.0,
+    "gram_upper_excess": 0.0,
+    "radial_lower_shortfall": 0.0
+  },
+  "smoke_test": {
+    "fitted_rho": 0.624,
+    "dimension": 11,
+    "calibration_bits": 1000,
+    "sketch_rows": 128,
+    "log_scale": -2.5577759132880162
+  },
+  "scope": "Floating-point diagnostic on specified directions and inputs."
+}

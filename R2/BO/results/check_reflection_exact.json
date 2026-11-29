@@ -1,0 +1,10 @@
+{
+  "dimension": 5,
+  "n": 2,
+  "r": 1,
+  "q": 4,
+  "cases": 45,
+  "strict_jensen_improvements": 24,
+  "arithmetic": "exact rational",
+  "tested": "reflection preserves interpolation, cancels tilt, and satisfies quadratic midpoint identity"
+}

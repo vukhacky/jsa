@@ -1,0 +1,12 @@
+{
+  "seed": 20261128,
+  "test_cases": 720,
+  "tolerance": 5e-07,
+  "max_absolute_errors": {
+    "log_determinant": 2.3420514416727656e-09,
+    "completion_distance_squared": 1.404210081545898e-12,
+    "sample_subspace": 5.0286968340975846e-14,
+    "conditional_lipschitz_excess": 0.0
+  },
+  "scope": "Finite-dimensional floating-point identities on seeded inputs."
+}

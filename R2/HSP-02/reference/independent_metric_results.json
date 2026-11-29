@@ -1,0 +1,745 @@
+[
+  {
+    "d": 4,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 5,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "nearest_count": 2,
+    "deficit": 2
+  },
+  {
+    "d": 4,
+    "q": 1,
+    "kind": "unbalanced",
+    "partition": [
+      1
+    ],
+    "ambient": 5,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "nearest_count": 2,
+    "deficit": 2
+  },
+  {
+    "d": 4,
+    "q": 3,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 5,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 0
+    },
+    "hamming_counts": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 0
+    },
+    "nearest_count": 0,
+    "deficit": 0
+  },
+  {
+    "d": 4,
+    "q": 3,
+    "kind": "unbalanced",
+    "partition": [],
+    "ambient": 5,
+    "ranks": {
+      "all-fixed": 0,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 0,
+      "relative-plus-fixed": 2
+    },
+    "nearest_count": 0,
+    "deficit": 0
+  },
+  {
+    "d": 4,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 6,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 4,
+      "relative-plus-fixed": 4
+    },
+    "nearest_count": 4,
+    "deficit": 2
+  },
+  {
+    "d": 4,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      1
+    ],
+    "ambient": 6,
+    "ranks": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 6,
+      "relative-plus-fixed": 4
+    },
+    "nearest_count": 4,
+    "deficit": 2
+  },
+  {
+    "d": 4,
+    "q": 1,
+    "kind": "unbalanced",
+    "partition": [
+      1
+    ],
+    "ambient": 6,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 4,
+      "relative-plus-fixed": 4
+    },
+    "nearest_count": 4,
+    "deficit": 2
+  },
+  {
+    "d": 4,
+    "q": 3,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 6,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 0
+    },
+    "hamming_counts": {
+      "all-fixed": 4,
+      "relative-plus-fixed": 0
+    },
+    "nearest_count": 0,
+    "deficit": 0
+  },
+  {
+    "d": 4,
+    "q": 3,
+    "kind": "unbalanced",
+    "partition": [],
+    "ambient": 6,
+    "ranks": {
+      "all-fixed": 0,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 0,
+      "relative-plus-fixed": 4
+    },
+    "nearest_count": 0,
+    "deficit": 0
+  },
+  {
+    "d": 4,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      1
+    ],
+    "ambient": 7,
+    "ranks": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 12,
+      "relative-plus-fixed": 8
+    },
+    "nearest_count": 8,
+    "deficit": 2
+  },
+  {
+    "d": 5,
+    "q": 0,
+    "kind": "unbalanced",
+    "partition": [
+      1,
+      1
+    ],
+    "ambient": 8,
+    "ranks": {
+      "relative": 2
+    },
+    "hamming_counts": {
+      "relative": 12
+    },
+    "nearest_count": 12,
+    "deficit": 5
+  },
+  {
+    "d": 5,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      1
+    ],
+    "ambient": 8,
+    "ranks": {
+      "relative": 2
+    },
+    "hamming_counts": {
+      "relative": 12
+    },
+    "nearest_count": 12,
+    "deficit": 4
+  },
+  {
+    "d": 5,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      1,
+      1
+    ],
+    "ambient": 8,
+    "ranks": {
+      "relative": 2
+    },
+    "hamming_counts": {
+      "relative": 12
+    },
+    "nearest_count": 12,
+    "deficit": 4
+  },
+  {
+    "d": 5,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      2
+    ],
+    "ambient": 8,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 8
+    },
+    "nearest_count": 8,
+    "deficit": 4
+  },
+  {
+    "d": 5,
+    "q": 3,
+    "kind": "balanced",
+    "partition": [
+      1
+    ],
+    "ambient": 8,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 8
+    },
+    "nearest_count": 8,
+    "deficit": 2
+  },
+  {
+    "d": 5,
+    "q": 0,
+    "kind": "unbalanced",
+    "partition": [
+      1,
+      1
+    ],
+    "ambient": 7,
+    "ranks": {
+      "relative": 2
+    },
+    "hamming_counts": {
+      "relative": 6
+    },
+    "nearest_count": 6,
+    "deficit": 5
+  },
+  {
+    "d": 5,
+    "q": 0,
+    "kind": "unbalanced",
+    "partition": [
+      2
+    ],
+    "ambient": 7,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 4
+    },
+    "nearest_count": 4,
+    "deficit": 5
+  },
+  {
+    "d": 5,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 7,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 4
+    },
+    "nearest_count": 4,
+    "deficit": 4
+  },
+  {
+    "d": 5,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      1
+    ],
+    "ambient": 7,
+    "ranks": {
+      "relative": 2
+    },
+    "hamming_counts": {
+      "relative": 6
+    },
+    "nearest_count": 6,
+    "deficit": 4
+  },
+  {
+    "d": 5,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      2
+    ],
+    "ambient": 7,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 4
+    },
+    "nearest_count": 4,
+    "deficit": 4
+  },
+  {
+    "d": 5,
+    "q": 2,
+    "kind": "unbalanced",
+    "partition": [
+      1
+    ],
+    "ambient": 7,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 4
+    },
+    "nearest_count": 4,
+    "deficit": 3
+  },
+  {
+    "d": 5,
+    "q": 3,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 7,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 4
+    },
+    "nearest_count": 4,
+    "deficit": 2
+  },
+  {
+    "d": 5,
+    "q": 3,
+    "kind": "balanced",
+    "partition": [
+      1
+    ],
+    "ambient": 7,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 4
+    },
+    "nearest_count": 4,
+    "deficit": 2
+  },
+  {
+    "d": 5,
+    "q": 4,
+    "kind": "unbalanced",
+    "partition": [],
+    "ambient": 7,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 4
+    },
+    "nearest_count": 4,
+    "deficit": 1
+  },
+  {
+    "d": 5,
+    "q": 5,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 7,
+    "ranks": {
+      "relative": 0
+    },
+    "hamming_counts": {
+      "relative": 0
+    },
+    "nearest_count": 0,
+    "deficit": 0
+  },
+  {
+    "d": 5,
+    "q": 0,
+    "kind": "unbalanced",
+    "partition": [
+      2
+    ],
+    "ambient": 6,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 2
+    },
+    "nearest_count": 2,
+    "deficit": 5
+  },
+  {
+    "d": 5,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 6,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 2
+    },
+    "nearest_count": 2,
+    "deficit": 4
+  },
+  {
+    "d": 5,
+    "q": 2,
+    "kind": "unbalanced",
+    "partition": [
+      1
+    ],
+    "ambient": 6,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 2
+    },
+    "nearest_count": 2,
+    "deficit": 3
+  },
+  {
+    "d": 5,
+    "q": 3,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 6,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 2
+    },
+    "nearest_count": 2,
+    "deficit": 2
+  },
+  {
+    "d": 5,
+    "q": 4,
+    "kind": "unbalanced",
+    "partition": [],
+    "ambient": 6,
+    "ranks": {
+      "relative": 1
+    },
+    "hamming_counts": {
+      "relative": 2
+    },
+    "nearest_count": 2,
+    "deficit": 1
+  },
+  {
+    "d": 5,
+    "q": 5,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 6,
+    "ranks": {
+      "relative": 0
+    },
+    "hamming_counts": {
+      "relative": 0
+    },
+    "nearest_count": 0,
+    "deficit": 0
+  },
+  {
+    "d": 5,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      1,
+      1
+    ],
+    "ambient": 9,
+    "ranks": {
+      "relative": 2
+    },
+    "hamming_counts": {
+      "relative": 24
+    },
+    "nearest_count": 24,
+    "deficit": 4
+  },
+  {
+    "d": 6,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 7,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "nearest_count": 2,
+    "deficit": 4
+  },
+  {
+    "d": 6,
+    "q": 1,
+    "kind": "unbalanced",
+    "partition": [
+      2
+    ],
+    "ambient": 7,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "nearest_count": 2,
+    "deficit": 4
+  },
+  {
+    "d": 6,
+    "q": 3,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 7,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "nearest_count": 2,
+    "deficit": 2
+  },
+  {
+    "d": 6,
+    "q": 3,
+    "kind": "unbalanced",
+    "partition": [
+      1
+    ],
+    "ambient": 7,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "nearest_count": 2,
+    "deficit": 2
+  },
+  {
+    "d": 6,
+    "q": 5,
+    "kind": "balanced",
+    "partition": [],
+    "ambient": 7,
+    "ranks": {
+      "all-fixed": 1,
+      "relative-plus-fixed": 0
+    },
+    "hamming_counts": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 0
+    },
+    "nearest_count": 0,
+    "deficit": 0
+  },
+  {
+    "d": 6,
+    "q": 5,
+    "kind": "unbalanced",
+    "partition": [],
+    "ambient": 7,
+    "ranks": {
+      "all-fixed": 0,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 0,
+      "relative-plus-fixed": 2
+    },
+    "nearest_count": 0,
+    "deficit": 0
+  },
+  {
+    "d": 6,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      1
+    ],
+    "ambient": 8,
+    "ranks": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "hamming_counts": {
+      "all-fixed": 6,
+      "relative-plus-fixed": 6
+    },
+    "nearest_count": 6,
+    "deficit": 4
+  },
+  {
+    "d": 6,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      2
+    ],
+    "ambient": 8,
+    "ranks": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 6,
+      "relative-plus-fixed": 4
+    },
+    "nearest_count": 4,
+    "deficit": 4
+  },
+  {
+    "d": 6,
+    "q": 1,
+    "kind": "unbalanced",
+    "partition": [
+      1,
+      1
+    ],
+    "ambient": 8,
+    "ranks": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "hamming_counts": {
+      "all-fixed": 6,
+      "relative-plus-fixed": 6
+    },
+    "nearest_count": 6,
+    "deficit": 4
+  },
+  {
+    "d": 6,
+    "q": 3,
+    "kind": "balanced",
+    "partition": [
+      1
+    ],
+    "ambient": 8,
+    "ranks": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 1
+    },
+    "hamming_counts": {
+      "all-fixed": 6,
+      "relative-plus-fixed": 4
+    },
+    "nearest_count": 4,
+    "deficit": 2
+  },
+  {
+    "d": 6,
+    "q": 1,
+    "kind": "balanced",
+    "partition": [
+      1,
+      1
+    ],
+    "ambient": 9,
+    "ranks": {
+      "all-fixed": 2,
+      "relative-plus-fixed": 2
+    },
+    "hamming_counts": {
+      "all-fixed": 12,
+      "relative-plus-fixed": 12
+    },
+    "nearest_count": 12,
+    "deficit": 4
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "ratio_bound_cases": 36,
+  "max_rho_abs_vi_over_u": 1.000000000000048,
+  "moment_ratio_cases": 36,
+  "max_moment_ratio_error": 7.216449660063518e-16,
+  "sketch_runs": 36,
+  "warning": "Tested directions are not a proof of a uniform bound. The entrywise certificate is a deterministic sufficient bound.",
+  "constants": [
+    {
+      "rho": 0.8,
+      "s_star": 0.5291502622129184,
+      "Gamma": 0.040821994520255284,
+      "I_star": 0.14739854348157092,
+      "K_star": 0.18822053800182603,
+      "beta_LAN": 0.3356190814833969,
+      "K_max": 0.5108256237659908,
+      "saddle_variance": 1.1828571428571417,
+      "tau": 0.6405529976913252,
+      "q_prefactor": 0.533572418262829,
+      "J_prefactor": 1.2010927149273551
+    },
+    {
+      "rho": 0.9,
+      "s_star": 0.7874007874011811,
+      "Gamma": 0.24257893850870665,
+      "I_star": 0.35443904125471937,
+      "K_star": 0.597017979763426,
+      "beta_LAN": 0.9514570210181453,
+      "K_max": 0.8303656034108255,
+      "saddle_variance": 0.43822580645161274,
+      "tau": 0.704720452830911,
+      "q_prefactor": 0.23506096248326996,
+      "J_prefactor": 2.284265972739429
+    }
+  ],
+  "saddle_rows": 6,
+  "critical_profile_rows": 18
+}

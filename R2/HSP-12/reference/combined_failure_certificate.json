@@ -1,0 +1,36 @@
+{
+  "r": "3/4",
+  "parity_blocks": 4,
+  "block_length": 10,
+  "source_dimension": 42,
+  "height": {
+    "lower_numerator": 707925651321,
+    "upper_numerator": 707925651322,
+    "denominator": 1000000000000
+  },
+  "head_production": {
+    "lower_numerator": 701934835430,
+    "upper_numerator": 701934835431,
+    "denominator": 1000000000000
+  },
+  "selector_production": {
+    "lower_numerator": 1254721463,
+    "upper_numerator": 1254721464,
+    "denominator": 1000000000000
+  },
+  "gap": {
+    "lower_numerator": -1035347136,
+    "upper_numerator": -1035347135,
+    "denominator": 1000000000000
+  },
+  "certified_gap_upper_bound": "-1/1000",
+  "full_envelope_gap": {
+    "lower_numerator": 4984783415,
+    "upper_numerator": 4984783416,
+    "denominator": 1000000000000
+  },
+  "certified_full_envelope_gap_lower_bound": "49/10000",
+  "square_root_scale": 100000000000000000000000000000000000,
+  "logarithm_terms": 100,
+  "scope": "Kmax=max(Kstar,Q), not the unrestricted convex envelope"
+}

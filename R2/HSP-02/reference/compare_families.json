@@ -1,0 +1,19 @@
+{
+  "algebraic_strata_by_degree": {
+    "4": 5,
+    "5": 11,
+    "6": 11,
+    "7": 21,
+    "8": 21,
+    "9": 38,
+    "10": 38
+  },
+  "native_and_extended_cases": 435,
+  "which_extremal_families_attained_minimum": {
+    "balanced+unbalanced": 144,
+    "balanced": 57,
+    "unbalanced": 24,
+    "relative": 210
+  },
+  "independent_direct_truth_table_minima_checked": 43
+}

@@ -1,0 +1,56 @@
+{
+  "gaussian": [
+    {
+      "abscissa": "0.1",
+      "computed": "4.05284741252193311441778",
+      "csv_absolute_error": "1.11441778e-15"
+    },
+    {
+      "abscissa": "0.248",
+      "computed": "1.63844291513561519243642",
+      "csv_absolute_error": "3.07563582e-16"
+    },
+    {
+      "abscissa": "0.5",
+      "computed": "1.0",
+      "csv_absolute_error": "0.0"
+    },
+    {
+      "abscissa": "0.784",
+      "computed": "1.87776445056311902314089",
+      "csv_absolute_error": "1.37685911e-15"
+    },
+    {
+      "abscissa": "0.9",
+      "computed": "4.05284741252193311441778",
+      "csv_absolute_error": "1.11441778e-15"
+    }
+  ],
+  "mixed": [
+    {
+      "abscissa": "0.0",
+      "computed": "4.31946690761268859016954",
+      "csv_absolute_error": "5.90169542e-16"
+    },
+    {
+      "abscissa": "0.185",
+      "computed": "4.40959956830713584654567",
+      "csv_absolute_error": "1.53454331e-16"
+    },
+    {
+      "abscissa": "0.5",
+      "computed": "4.46740110027233965470862",
+      "csv_absolute_error": "1.54708623e-16"
+    },
+    {
+      "abscissa": "0.855",
+      "computed": "4.39378730007461661603547",
+      "csv_absolute_error": "6.16035473e-16"
+    },
+    {
+      "abscissa": "1.0",
+      "computed": "4.31946690761268859016954",
+      "csv_absolute_error": "5.90169542e-16"
+    }
+  ]
+}

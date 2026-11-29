@@ -1,0 +1,5 @@
+{
+  "three_atom_laws": 640,
+  "loss_minimizer_and_integral_checks": 3020,
+  "includes_nonunique_quantiles": true
+}

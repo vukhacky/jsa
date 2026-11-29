@@ -1,0 +1,44 @@
+{
+  "seed": 20261128,
+  "finite_spectrum": [
+    {
+      "n": 7,
+      "correlations": 22,
+      "directions": 35,
+      "max_coefficient_l1_error": 1.4374510491557504,
+      "max_observed_cone_relative_error": 0.58617225525812
+    },
+    {
+      "n": 31,
+      "correlations": 22,
+      "directions": 35,
+      "max_coefficient_l1_error": 0.3219450714416642,
+      "max_observed_cone_relative_error": 0.24239218137982074
+    },
+    {
+      "n": 127,
+      "correlations": 22,
+      "directions": 35,
+      "max_coefficient_l1_error": 0.0794935927315586,
+      "max_observed_cone_relative_error": 0.07244792280238828
+    },
+    {
+      "n": 511,
+      "correlations": 22,
+      "directions": 35,
+      "max_coefficient_l1_error": 0.03719714333411747,
+      "max_observed_cone_relative_error": 0.019042986286666463
+    }
+  ],
+  "direct_cube_comparisons": 9,
+  "largest_direct_cube_absolute_error": 2.809974475326271e-13,
+  "fitted_pilot": {
+    "signs": 1024,
+    "fitted_rho": 0.724609375,
+    "coefficients": [
+      0.4987441184639465,
+      0.02631462787394412
+    ]
+  },
+  "scope": "Finite floating-point validation. The uniform n-dependent bias bound has an analytic proof."
+}

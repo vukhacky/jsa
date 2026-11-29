@@ -1,0 +1,20 @@
+{
+  "seed": 14729,
+  "replicates": 20000,
+  "n": 8,
+  "p": 30,
+  "d": 2,
+  "r": 4,
+  "q": 20,
+  "delta": 0.6,
+  "full_risk": 1.4605005392079042,
+  "predicted_conditional_risk": 1.9728363493557506,
+  "empirical_mean": 1.977951690204133,
+  "standard_error": 0.004002806694989256,
+  "standardized_difference": 1.2779385161881065,
+  "max_interpolation_residual": 2.375877272697835e-14,
+  "public_metric_max_prediction_error": 2.275957200481571e-15,
+  "public_metric_loss_error": 1.1102230246251565e-15,
+  "python": "3.12.14",
+  "numpy": "2.3.5"
+}

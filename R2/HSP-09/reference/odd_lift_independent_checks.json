@@ -1,0 +1,11 @@
+{
+  "unanimity_stability": {
+    "distinct_tables": 19,
+    "input_rows": 43416,
+    "independent_noise_comparisons": 114
+  },
+  "threshold_energies": {
+    "dyadic_thresholds": 1031,
+    "weighted_bit_energy_inequalities": 8239
+  }
+}

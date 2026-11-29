@@ -1,0 +1,17 @@
+{
+  "sympy": "1.14.0",
+  "pass": true,
+  "identities": [
+    "corner profile second derivative with q=k^3",
+    "corner interface difference of fourth powers",
+    "central Hessian determinant in T,Z",
+    "positive polynomial coefficients after Z=2+w",
+    "centered edges in the central region"
+  ],
+  "positive_cubic_ascending": [
+    48,
+    120,
+    62,
+    9
+  ]
+}

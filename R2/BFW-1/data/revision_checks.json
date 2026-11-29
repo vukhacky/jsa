@@ -1,0 +1,14 @@
+{
+  "seed": 20261110,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "finite_scale_cases": 40000,
+  "finite_scale_ratio_min": 0.25000000572200504,
+  "finite_scale_ratio_max": 0.8600946802822186,
+  "nuisance_sandwich_cases": 252,
+  "majority_ratio_coordinate_cases": 3240,
+  "approximate_proposal_trials": 48,
+  "exact_power_certificate_cases": 47,
+  "cone_projection_optimizations": 900
+}

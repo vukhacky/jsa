@@ -1,0 +1,548 @@
+{
+  "all_four_bit_truth_tables": 65536,
+  "levels": {
+    "d2-all": [
+      "1/2",
+      "0"
+    ],
+    "d2-balanced": [
+      "1/2",
+      "0"
+    ],
+    "d3-all": [
+      "3/4",
+      "11/16"
+    ],
+    "d3-balanced": [
+      "3/4",
+      "5/8"
+    ],
+    "d4-all": [
+      "13/16",
+      "3/4"
+    ],
+    "d4-balanced": [
+      "3/4",
+      "11/16"
+    ]
+  },
+  "canonical_distance_cases": {
+    "4": [
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 3,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/16",
+        "n": 5
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 1,
+        "other_blocks": [
+          3
+        ],
+        "r": 1,
+        "distance": "1/16",
+        "n": 6
+      },
+      {
+        "q": 1,
+        "balanced": false,
+        "fixed": 2,
+        "other_blocks": [
+          3
+        ],
+        "r": 1,
+        "distance": "1/16",
+        "n": 5
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 1,
+        "other_blocks": [],
+        "r": 0,
+        "distance": "0",
+        "n": 5
+      },
+      {
+        "q": 3,
+        "balanced": false,
+        "fixed": 4,
+        "other_blocks": [],
+        "r": 0,
+        "distance": "0",
+        "n": 5
+      }
+    ],
+    "5": [
+      {
+        "q": 0,
+        "balanced": false,
+        "fixed": 1,
+        "other_blocks": [
+          3,
+          3
+        ],
+        "r": 2,
+        "distance": "3/64",
+        "n": 7
+      },
+      {
+        "q": 0,
+        "balanced": false,
+        "fixed": 1,
+        "other_blocks": [
+          5
+        ],
+        "r": 1,
+        "distance": "1/32",
+        "n": 6
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 4,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/32",
+        "n": 6
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 2,
+        "other_blocks": [
+          3
+        ],
+        "r": 2,
+        "distance": "3/64",
+        "n": 7
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          3,
+          3
+        ],
+        "r": 2,
+        "distance": "3/64",
+        "n": 8
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          5
+        ],
+        "r": 1,
+        "distance": "1/32",
+        "n": 7
+      },
+      {
+        "q": 2,
+        "balanced": false,
+        "fixed": 3,
+        "other_blocks": [
+          3
+        ],
+        "r": 1,
+        "distance": "1/32",
+        "n": 6
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 2,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/32",
+        "n": 6
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          3
+        ],
+        "r": 1,
+        "distance": "1/32",
+        "n": 7
+      },
+      {
+        "q": 4,
+        "balanced": false,
+        "fixed": 5,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/32",
+        "n": 6
+      },
+      {
+        "q": 5,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [],
+        "r": 0,
+        "distance": "0",
+        "n": 6
+      }
+    ],
+    "6": [
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 5,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/64",
+        "n": 7
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 3,
+        "other_blocks": [
+          3
+        ],
+        "r": 2,
+        "distance": "3/128",
+        "n": 8
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 1,
+        "other_blocks": [
+          3,
+          3
+        ],
+        "r": 2,
+        "distance": "3/128",
+        "n": 9
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 1,
+        "other_blocks": [
+          5
+        ],
+        "r": 1,
+        "distance": "1/64",
+        "n": 8
+      },
+      {
+        "q": 1,
+        "balanced": false,
+        "fixed": 2,
+        "other_blocks": [
+          3,
+          3
+        ],
+        "r": 2,
+        "distance": "3/128",
+        "n": 8
+      },
+      {
+        "q": 1,
+        "balanced": false,
+        "fixed": 2,
+        "other_blocks": [
+          5
+        ],
+        "r": 1,
+        "distance": "1/64",
+        "n": 7
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 3,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/64",
+        "n": 7
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 1,
+        "other_blocks": [
+          3
+        ],
+        "r": 1,
+        "distance": "1/64",
+        "n": 8
+      },
+      {
+        "q": 3,
+        "balanced": false,
+        "fixed": 4,
+        "other_blocks": [
+          3
+        ],
+        "r": 1,
+        "distance": "1/64",
+        "n": 7
+      },
+      {
+        "q": 5,
+        "balanced": true,
+        "fixed": 1,
+        "other_blocks": [],
+        "r": 0,
+        "distance": "0",
+        "n": 7
+      },
+      {
+        "q": 5,
+        "balanced": false,
+        "fixed": 6,
+        "other_blocks": [],
+        "r": 0,
+        "distance": "0",
+        "n": 7
+      }
+    ],
+    "7": [
+      {
+        "q": 0,
+        "balanced": false,
+        "fixed": 1,
+        "other_blocks": [
+          3,
+          3,
+          3
+        ],
+        "r": 3,
+        "distance": "7/512",
+        "n": 10
+      },
+      {
+        "q": 0,
+        "balanced": false,
+        "fixed": 1,
+        "other_blocks": [
+          3,
+          5
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 9
+      },
+      {
+        "q": 0,
+        "balanced": false,
+        "fixed": 1,
+        "other_blocks": [
+          7
+        ],
+        "r": 1,
+        "distance": "1/128",
+        "n": 8
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 6,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/128",
+        "n": 8
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 4,
+        "other_blocks": [
+          3
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 9
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 2,
+        "other_blocks": [
+          3,
+          3
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 10
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 2,
+        "other_blocks": [
+          5
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 9
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          3,
+          3,
+          3
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 11
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          3,
+          5
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 10
+      },
+      {
+        "q": 1,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          7
+        ],
+        "r": 1,
+        "distance": "1/128",
+        "n": 9
+      },
+      {
+        "q": 2,
+        "balanced": false,
+        "fixed": 3,
+        "other_blocks": [
+          3,
+          3
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 9
+      },
+      {
+        "q": 2,
+        "balanced": false,
+        "fixed": 3,
+        "other_blocks": [
+          5
+        ],
+        "r": 1,
+        "distance": "1/128",
+        "n": 8
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 4,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/128",
+        "n": 8
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 2,
+        "other_blocks": [
+          3
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 9
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          3,
+          3
+        ],
+        "r": 2,
+        "distance": "3/256",
+        "n": 10
+      },
+      {
+        "q": 3,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          5
+        ],
+        "r": 1,
+        "distance": "1/128",
+        "n": 9
+      },
+      {
+        "q": 4,
+        "balanced": false,
+        "fixed": 5,
+        "other_blocks": [
+          3
+        ],
+        "r": 1,
+        "distance": "1/128",
+        "n": 8
+      },
+      {
+        "q": 5,
+        "balanced": true,
+        "fixed": 2,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/128",
+        "n": 8
+      },
+      {
+        "q": 5,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [
+          3
+        ],
+        "r": 1,
+        "distance": "1/128",
+        "n": 9
+      },
+      {
+        "q": 6,
+        "balanced": false,
+        "fixed": 7,
+        "other_blocks": [],
+        "r": 1,
+        "distance": "1/128",
+        "n": 8
+      },
+      {
+        "q": 7,
+        "balanced": true,
+        "fixed": 0,
+        "other_blocks": [],
+        "r": 0,
+        "distance": "0",
+        "n": 8
+      }
+    ]
+  }
+}
